@@ -1,0 +1,18 @@
+﻿@page "/profile"
+
+<h2>Student Profile</h2>
+
+<img src="@photoPath"
+     alt="Student Photo"
+     width="200" />
+
+<p><strong>Name:</strong> @studentName</p>
+<p><strong>Course:</strong> @courseName</p>
+<p><strong>Batch Year:</strong> @batchYear</p>
+
+@code {
+    string photoPath = "Image/student1.jpg";
+    string studentName = "Isha Upreti";
+    string courseName = "BIT";
+    string batchYear = "2023";
+}
